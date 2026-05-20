@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #f5f0e8;
+  color: #0d0d0d;
+  margin: 0;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #e8e0d0;
+}
+::-webkit-scrollbar-thumb {
+  background: #a09880;
+  border-radius: 3px;
+}
+
+@layer utilities {
+  .drag-over {
+    background-color: #e8e0d0 !important;
+    border-style: dashed !important;
+  }
+}
